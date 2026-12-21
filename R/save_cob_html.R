@@ -3,11 +3,11 @@
 #' 
 
 save_cob_html <- function(url, directory, overwrite = FALSE) {
-  page <- basename(url)
+  bias <- basename(url)
 
   file_name <- file.path(
     directory, 
-    paste0("cob_page_", sprintf("%03d", as.numeric(page)), ".html")
+    paste0(bias, ".html")
   )
 
   if (!overwrite && file.exists(file_name)) {
