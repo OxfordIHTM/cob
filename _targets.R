@@ -8,7 +8,17 @@ for (f in list.files(here::here("R"), full.names = TRUE)) source (f)
 
 ## Data targets ----
 data_targets <- tar_plan(
-  
+  tar_target(
+    name = cob_urls,
+    command = create_cob_urls()
+  ),
+
+  tar_target(
+    name = cob_htmls,
+    command = save_cob_html(cob_urls, directory = "data-raw/html"),
+    pattern = map(cob_urls),
+    format = "file"
+  )
 )
 
 
