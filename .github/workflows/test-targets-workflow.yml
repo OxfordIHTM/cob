@@ -11,8 +11,7 @@ jobs:
   test-targets-workflow:
     runs-on: ubuntu-latest
     container: rocker/tidyverse:4.6.2
-    env:
-      GIT_CRYPT_KEY64: ${{ secrets.GIT_CRYPT_KEY64 }}
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v6
       

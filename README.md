@@ -1,7 +1,7 @@
 
 <!-- README.md is generated from README.Rmd. Please edit that file -->
 
-# cob: A machine-actionable database of the Catalogue of Biases
+# cob: A machine-actionable knowledge base of the Catalogue of Bias
 
 <!-- badges: start -->
 
@@ -23,7 +23,33 @@ database.
 
 ## About the Project
 
-\[A DESCRIPTION OF THE PROJECT GOES HERE\]
+The [Catalogue of Bias](https://catalogofbias.org/) is a collaborative,
+evolving resource dedicated to documenting the diversity, nature, and
+impact of biases that may arise throughout the design, conduct,
+analysis, and interpretation of health research. Building on David
+Sackett’s seminal 1979 paper *Bias in Analytic Research* and his
+recommendation for the continued development of an annotated catalogue
+of bias, the Catalogue provides definitions, illustrative examples,
+descriptions of the potential magnitude and direction of bias, and
+approaches to its prevention or mitigation. Established in 2017, the
+Catalogue of Bias Collaboration seeks to strengthen the recognition,
+understanding, and critical appraisal of bias in research and support
+the appropriate interpretation and application of evidence in healthcare
+decision-making. The [`cob`](https://github.com/OxfordIHTM/cob) project
+transforms the [Catalogue of Bias](https://catalogofbias.org/) into a
+structured, machine-actionable knowledge base, extending its
+accessibility and utility beyond conventional human-readable formats to
+support computational knowledge retrieval, integration, and reuse.
+
+By curating this body of methodological knowledge into an [Open
+Knowledge Format (OKF)](https://okf.md/) knowledge bundle and a vector
+database, the `cob` project extends the original endeavour into the
+domain of machine-actionable knowledge representation, enabling semantic
+search, computational reuse, and retrieval-augmented generation (RAG)
+applications. In doing so, `cob` aims to facilitate the systematic
+integration of knowledge about bias into AI-enabled research workflows,
+critical appraisal, evidence synthesis, and evidence-informed healthcare
+decision-making.
 
 ## Repository Structure
 
@@ -32,13 +58,14 @@ The project repository is structured as follows:
     cob
         |-- .github/
         |-- R/
-        |-- data-raw/
         |-- data/
+        |-- data-raw/
         |-- outputs/
+        |-- R/
         |-- renv/
         |-- reports/
-        |-- .Rprofile
         |-- _targets.R
+        |-- .Rprofile
         |-- packages.R
         |-- renv.lock
 
@@ -46,16 +73,17 @@ The project repository is structured as follows:
   workflows via continuous integration and continuous deployment (CI/CD)
   using Github Actions.
 
-- `R/` contains functions developed/created specifically for use in this
-  workflow.
-
-- `data-raw/` contains raw datasets, usually either downloaded from
-  source or added manually, that are used in the project.
-
 - `data/` contains intermediate and final data outputs produced by the
   workflow.
 
-- `outputs/` contains compiled reports and figures produced by the
+- `data-raw/` contains raw datasets or sources of data, usually either
+  downloaded from source or added manually, that are used in the
+  project.
+
+- `outputs/` contains compiled reports, figures, and other outputs
+  produced by the workflow.
+
+- `R/` contains functions developed/created specifically for use in this
   workflow.
 
 - `renv/` contains `renv` package specific files and directories used by
@@ -68,13 +96,13 @@ The project repository is structured as follows:
 - `reports/` contains literate code for R Markdown and/or Quarto reports
   rendered in the workflow.
 
+- `_targets.R` file defines the steps in the workflow’s data ingest,
+  data processing, data analysis, and reporting pipeline.
+
 - `.Rprofile` file is a project R profile generated when initiating
   `renv` for the first time. This file is run automatically every time R
   is run within this project, and `renv` uses it to configure the R
   session to use the `renv` project library.
-
-- `_targets.R` file defines the steps in the workflow’s data ingest,
-  data processing, data analysis, and reporting pipeline.
 
 - `packages.R` file lists out all R package dependencies required by the
   workflow.
@@ -115,16 +143,37 @@ project is being initiated for the first time by a user.
 The current workflow has the following steps:
 
 ``` mermaid
+graph LR
+  style Graph fill:#FFFFFF00,stroke:#000000;
+  subgraph Graph
+    direction LR
+    x740727bfb2bb4dbf(["cob_page_index_urls"]):::queued --> x9163647b1172bde4(["cob_bias_urls"]):::queued
+    x9163647b1172bde4(["cob_bias_urls"]):::queued --> x2cda8c4445b2e2a5["cob_html_downloads"]:::queued
+    x9163647b1172bde4(["cob_bias_urls"]):::queued --> x596738344a3c9b03["cob_text"]:::queued
+    x2cda8c4445b2e2a5["cob_html_downloads"]:::queued --> x596738344a3c9b03["cob_text"]:::queued
+    x9163647b1172bde4(["cob_bias_urls"]):::queued --> xeec15e618eae5adc["cob_text_markdown"]:::queued
+    x596738344a3c9b03["cob_text"]:::queued --> xeec15e618eae5adc["cob_text_markdown"]:::queued
+    
+  end
 ```
 
 ## Authors
 
-\[LIST OF AUTHORS GOES HERE\]
+Ernest Guevarra - [University of Oxford](https://www.ox.ac.uk) and
+[Oxford Global Health Advisory](https://oxgha.org/)
 
 ## License
 
-\[LICENSE INFORMATION GOES HERE\]
+All code in this project is released under a
+[GPL-3.0](https://www.gnu.org/licenses/gpl-3.0.en.html#license-text)
+license. All written text in this project is released under a
+[CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/deed.en)
+license. All data is released under a
+[CC0](https://creativecommons.org/public-domain/cc0/) license.
 
 ## Citation
 
-\[CITATION INFORMATION GOES HERE\]
+If you use the code, text, and/or data provided in this repository in
+your work/research, please cite this work using the suggested
+appropriate citation provided in
+[CITATION.cff](https://github.com/OxfordIHTM/cob/blob/main/CITATION.cff).
