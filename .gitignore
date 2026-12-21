@@ -9,3 +9,7 @@ docs
 README.html
 
 .DS_Store
+
+data-raw/html/*.html
+
+outputs/markdown/*.md
