@@ -1,7 +1,7 @@
 
 <!-- README.md is generated from README.Rmd. Please edit that file -->
 
-# cob: A machine-actionable knowledge base of the Catalogue of Bias
+# cob: A machine-actionable knowledge base of the Catalogue of Bias <img src="https://github.com/OxfordIHTM/ihealth-images/blob/main/ihealth/cob.png?raw=true" width="200" align="right" />
 
 <!-- badges: start -->
 
@@ -16,7 +16,7 @@ text](https://img.shields.io/badge/license_for_writing-CC_BY_4.0-blue)](https://
 [![License for
 data](https://img.shields.io/badge/license_for_data-CC0-blue)](https://creativecommons.org/public-domain/cc0/)
 [![test targets
-workflow](https://github.com/OxfordIHTM/cob/actions/workflows/test-targets-workflow.yml/badge.svg)](https://github.com/OxfordIHTM/cob/actions/workflows/test-targets-workflow.yml)
+workflow](https://github.com/OxfordIHTM/cob/actions/workflows/test-targets-workflow.yml/badge.svg?branch=main)](https://github.com/OxfordIHTM/cob/actions/workflows/test-targets-workflow.yml)
 <!-- badges: end -->
 
 This repository is a
@@ -160,11 +160,11 @@ graph LR
     x3015a1c7f4959cd2(["cob_knowledge_store_location"]):::queued --> x77f3df02d487dcfd(["cob_knowledge_store"]):::queued
     xc19b8d3770409d33["cob_markdown_chunks"]:::queued --> x77f3df02d487dcfd(["cob_knowledge_store"]):::queued
     x1a53107f15848636(["local_gemma_embedding_model"]):::queued --> x77f3df02d487dcfd(["cob_knowledge_store"]):::queued
-    x0b188fcdab66ebc1["cob_markdown_text"]:::skipped --> xc19b8d3770409d33["cob_markdown_chunks"]:::queued
-    x9163647b1172bde4(["cob_bias_urls"]):::skipped --> xdd7abb1841098ba7["cob_markdown_files"]:::completed
-    x0b188fcdab66ebc1["cob_markdown_text"]:::skipped --> xdd7abb1841098ba7["cob_markdown_files"]:::completed
-    x9163647b1172bde4(["cob_bias_urls"]):::skipped --> x0b188fcdab66ebc1["cob_markdown_text"]:::skipped
-    x2cda8c4445b2e2a5["cob_html_downloads"]:::skipped --> x0b188fcdab66ebc1["cob_markdown_text"]:::skipped
+    x0b188fcdab66ebc1["cob_markdown_text"]:::queued --> xc19b8d3770409d33["cob_markdown_chunks"]:::queued
+    x9163647b1172bde4(["cob_bias_urls"]):::skipped --> xdd7abb1841098ba7["cob_markdown_files"]:::queued
+    x0b188fcdab66ebc1["cob_markdown_text"]:::queued --> xdd7abb1841098ba7["cob_markdown_files"]:::queued
+    x9163647b1172bde4(["cob_bias_urls"]):::skipped --> x0b188fcdab66ebc1["cob_markdown_text"]:::queued
+    x2cda8c4445b2e2a5["cob_html_downloads"]:::skipped --> x0b188fcdab66ebc1["cob_markdown_text"]:::queued
     
   end
 ```
