@@ -1,0 +1,115 @@
+cff-version: 1.2.0
+message: "If you use the code, written text, or data in this repository, please cite it using these metadata:"
+authors:
+  - family-names: Guevarra
+    given-names: Ernest
+    orcid: https://orcid.org/0000-0002-4887-4415
+contact:
+  - affiliation: "University of Oxford"
+    email: ernest@guevarra.io
+    family-names: Guevarra
+    given-names: Ernest
+title: "cob: A machine-actionable knowledge base of the Catalogue of Bias"
+repository-code: https://github.com/OxfordIHTM/cob
+license: GPL-3.0-or-later
+date-released: 2026-12-22
+version: 0.0.0.9000
+# identifiers:
+#   - type: doi
+#     value: 10.5281/zenodo.24822760
+references:
+  - authors:
+      - name: Catalogue of Bias Collaboration
+        website: https://catalogofbias.org/
+      - family-names: Spencer
+        given-names: EA
+      - family-names: Heneghan
+        given-names: C
+      - family-names: Aronson
+        given-names: JK
+    type: generic
+    title: "Adherence Bias"
+    collection-title: Catalogue of Bias
+    year: "2023"
+    url: https://catalogofbias.org/biases/adherence-bias/
+  - authors:
+      - name: Catalogue of Bias Collaboration
+        website: https://catalogofbias.org/
+      - family-names: Spencer
+        given-names: EA
+      - family-names: Aronson
+        given-names: JK
+      - family-names: Nunan
+        given-names: D
+      - family-names: Heneghan
+        given-names: C
+    type: generic
+    title: "Berkson's Bias"
+    collection-title: Catalogue of Bias
+    year: "2018"
+    url: www.catalogueofbiases.org/biases/admission-rate-berkson-bias
+  - authors:
+      - name: Catalogue of Bias Collaboration
+        website: https://catalogofbias.org/
+      - family-names: Wu
+        given-names: AD
+      - family-names: McPherson
+        given-names: K
+    type: generic
+    title: "Affiliation Bias"
+    collection-title: Catalogue of Bias
+    year: "2026"
+    url: https://catalogofbias.org/biases/affiliation-bias/
+  - authors:
+      - name: Catalogue of Bias Collaboration
+        website: https://catalogofbias.org/
+      - family-names: Spencer
+        given-names: EA
+      - family-names: Heneghan
+        given-names: C
+      - family-names: Nunan
+        given-names: D
+    type: generic
+    title: "Allocation Bias"
+    collection-title: Catalogue of Bias
+    year: "2017"
+    url: https://catalogofbias.org/biases/allocation-bias/
+  - authors:
+      - name: Catalogue of Bias Collaboration
+        website: https://catalogofbias.org/
+      - family-names: Spencer
+        given-names: EA
+      - family-names: Heneghan
+        given-names: C
+    type: generic
+    title: "All’s well literature bias"
+    collection-title: Catalogue of Bias
+    year: "2018"
+    url: https://catalogofbias.org/biases/alls-well-literature-bias/
+  - authors:
+      - name: Catalogue of Bias Collaboration
+        website: https://catalogofbias.org/
+      - family-names: Brassey
+        given-names: J
+      - family-names: Mahtani
+        given-names: KR
+      - family-names: Spencer
+        given-names: EA
+    type: generic
+    title: "Apprehension bias"
+    collection-title: Catalogue of Bias
+    year: "2019"
+    url: https://catalogofbias.org/biases/apprehension-bias/
+  - authors:
+      - name: Catalogue of Bias Collaboration
+        website: https://catalogofbias.org/
+      - family-names: Spencer
+        given-names: EA
+      - family-names: Brassey
+        given-names: J
+    type: generic
+    title: "Ascertainment bias"
+    collection-title: Catalogue of Bias
+    year: "2017"
+    url: https://catalogofbias.org/biases/ascertainment-bias/
+
