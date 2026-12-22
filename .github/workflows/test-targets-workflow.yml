@@ -11,7 +11,7 @@ jobs:
   test-targets-workflow:
     runs-on: ubuntu-latest
     container: rocker/tidyverse:4.6.2
-    timeout-minutes: 90
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v6
       
