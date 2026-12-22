@@ -14,9 +14,9 @@ repository-code: https://github.com/OxfordIHTM/cob
 license: GPL-3.0-or-later
 date-released: 2026-12-22
 version: 0.0.0.9000
-# identifiers:
-#   - type: doi
-#     value: 10.5281/zenodo.24822760
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24822760
 references:
   - authors:
       - name: Catalogue of Bias Collaboration

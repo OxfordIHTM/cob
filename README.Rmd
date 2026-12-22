@@ -20,6 +20,7 @@ knitr::opts_chunk$set(
 [![License for written text](https://img.shields.io/badge/license_for_writing-CC_BY_4.0-blue)](https://creativecommons.org/licenses/by/4.0/)
 [![License for data](https://img.shields.io/badge/license_for_data-CC0-blue)](https://creativecommons.org/public-domain/cc0/)
 [![test targets workflow](https://github.com/OxfordIHTM/cob/actions/workflows/test-targets-workflow.yml/badge.svg?branch=main)](https://github.com/OxfordIHTM/cob/actions/workflows/test-targets-workflow.yml)
+[![DOI](https://zenodo.org/badge/github/1505572584.svg)](https://doi.org/10.5281/zenodo.25543538)
 <!-- badges: end -->
 
 This repository is a [`{targets}`](https://docs.ropensci.org/targets/)-based, [`{renv}`](https://rstudio.github.io/renv/articles/renv.html)-enabled, and large language model (LLM)-assisted [`R`](https://cran.r-project.org/) workflow for curating and managing the [University of Oxford](https://www.ox.ac.uk) [Nuffield Department of Primary Care Health Sciences](https://www.phc.ox.ac.uk/) [Centre for Evidence-Based Medicine](https://www.cebm.ox.ac.uk/)'s  [Catalogue of Bias](https://catalogofbias.org) into a machine-actionable database.

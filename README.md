@@ -17,6 +17,7 @@ text](https://img.shields.io/badge/license_for_writing-CC_BY_4.0-blue)](https://
 data](https://img.shields.io/badge/license_for_data-CC0-blue)](https://creativecommons.org/public-domain/cc0/)
 [![test targets
 workflow](https://github.com/OxfordIHTM/cob/actions/workflows/test-targets-workflow.yml/badge.svg?branch=main)](https://github.com/OxfordIHTM/cob/actions/workflows/test-targets-workflow.yml)
+[![DOI](https://zenodo.org/badge/github/1505572584.svg)](https://doi.org/10.5281/zenodo.25543538)
 <!-- badges: end -->
 
 This repository is a
