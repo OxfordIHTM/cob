@@ -1,28 +1,43 @@
 name: test targets workflow
 
 on:
-  push:
-    branches: [main, master]
   pull_request:
     branches: [main, master]
-  workflow_dispatch:
 
 jobs:
   test-targets-workflow:
     runs-on: ubuntu-latest
     container: rocker/tidyverse:4.6.2
-    timeout-minutes: 90
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v6
       
-      - name: Install system dependencies
-        run: |
-          apt-get update && apt-get install -y --no-install-recommends \
-          libxt6 libglpk-dev libuv1-dev cmake
-          
       - name: Trust git repo
         run: |
           git config --global --add safe.directory /__w/cob/cob
+
+      - name: Install system dependencies
+        run: |
+          apt-get update && apt-get install -y --no-install-recommends \
+          libxt6 libglpk-dev libuv1-dev cmake curl zstd
+
+      - name: Setup Ollama
+        uses: ai-action/setup-ollama@v2
+
+      - name: Cache Ollama models
+        uses: actions/cache@v4
+        with:
+          path: ~/.ollama
+          key: ${{ runner.os }}-ollama-embeddinggemma-2:740m
+
+      - name: Start Ollama server
+        run: |
+          nohup ollama serve > /tmp/ollama.log 2>&1 &
+          until curl -s http://localhost:11434/api/tags > /dev/null; do sleep 1; done
+
+      - name: Pull embeddings model
+        run: |
+          ollama pull embeddinggemma-2:740m
           
       - name: Install packages from renv.lock (with cache)
         if: ${{ !env.ACT }}  
@@ -40,5 +55,3 @@ jobs:
         run: |
           targets::tar_make()
         shell: Rscript {0}
-        
-        

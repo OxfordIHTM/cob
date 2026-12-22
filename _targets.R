@@ -76,33 +76,22 @@ llm_targets <- tar_plan(
 )
 
 
-## Analysis targets ----
-analysis_targets <- tar_plan(
-  
-)
-
-
 ## Output targets ----
 output_targets <- tar_plan(
   tar_target(
     name = cob_markdown_files,
     command = create_markdown_doc(
-      markdown_text = as.character(cob_markdown_text), bias_url = cob_bias_urls,
+      markdown_text = cob_markdown_text, bias_url = cob_bias_urls,
       directory = "outputs/markdown"
     ),
-    pattern = map(cob_markdown_text, cob_bias_urls)
+    pattern = map(cob_markdown_text, cob_bias_urls),
+    format = "file"
   )
 )
 
 
 ## Reporting targets ----
 report_targets <- tar_plan(
-  
-)
-
-
-## Deploy targets ----
-deploy_targets <- tar_plan(
   
 )
 
