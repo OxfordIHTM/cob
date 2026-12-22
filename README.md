@@ -1,7 +1,7 @@
 
 <!-- README.md is generated from README.Rmd. Please edit that file -->
 
-# cob: A machine-actionable knowledge base of the Catalogue of Bias <img src="https://github.com/OxfordIHTM/ihealth-images/blob/main/ihealth/ihealth_footer.png?raw=true" width="200" align="right" />
+# cob: A machine-actionable knowledge base of the Catalogue of Bias <img src="https://github.com/OxfordIHTM/ihealth-images/blob/main/ihealth/cob.png?raw=true" width="200" align="right" />
 
 <!-- badges: start -->
 
