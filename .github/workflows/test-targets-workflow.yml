@@ -15,14 +15,22 @@ jobs:
     steps:
       - uses: actions/checkout@v6
       
+      - name: Trust git repo
+        run: |
+          git config --global --add safe.directory /__w/cob/cob
+
       - name: Install system dependencies
         run: |
           apt-get update && apt-get install -y --no-install-recommends \
           libxt6 libglpk-dev libuv1-dev cmake
-          
-      - name: Trust git repo
+
+      - name: Setup Ollama
         run: |
-          git config --global --add safe.directory /__w/cob/cob
+          curl -fsSL https://ollama.com/install.sh | bash
+
+      - name: Pull embeddings model
+        run: |
+          ollama pull embeddinggemma-2:740m
           
       - name: Install packages from renv.lock (with cache)
         if: ${{ !env.ACT }}  
@@ -40,5 +48,3 @@ jobs:
         run: |
           targets::tar_make()
         shell: Rscript {0}
-        
-        
