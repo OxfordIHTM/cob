@@ -13,3 +13,6 @@ README.html
 data-raw/html/*.html
 
 outputs/markdown/*.md
+
+*.duckdb
+*.duckdb.wal
