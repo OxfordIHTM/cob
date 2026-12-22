@@ -18,8 +18,7 @@ and large language model (LLM)-assisted
 the [University of Oxford](https://www.ox.ac.uk) [Nuffield Department of
 Primary Care Health Sciences](https://www.phc.ox.ac.uk/) [Centre for
 Evidence-Based Medicine](https://www.cebm.ox.ac.uk/)’s [Catalogue of
-Biases](https://catalogofbias.org/biases/) into a machine-actionable
-database.
+Bias](https://catalogofbias.org) into a machine-actionable database.
 
 ## About the Project
 
@@ -147,12 +146,16 @@ graph LR
   style Graph fill:#FFFFFF00,stroke:#000000;
   subgraph Graph
     direction LR
-    x740727bfb2bb4dbf(["cob_page_index_urls"]):::queued --> x9163647b1172bde4(["cob_bias_urls"]):::queued
-    x9163647b1172bde4(["cob_bias_urls"]):::queued --> x2cda8c4445b2e2a5["cob_html_downloads"]:::queued
-    x9163647b1172bde4(["cob_bias_urls"]):::queued --> x596738344a3c9b03["cob_text"]:::queued
-    x2cda8c4445b2e2a5["cob_html_downloads"]:::queued --> x596738344a3c9b03["cob_text"]:::queued
-    x9163647b1172bde4(["cob_bias_urls"]):::queued --> xeec15e618eae5adc["cob_text_markdown"]:::queued
-    x596738344a3c9b03["cob_text"]:::queued --> xeec15e618eae5adc["cob_text_markdown"]:::queued
+    x740727bfb2bb4dbf(["cob_page_index_urls"]):::skipped --> x9163647b1172bde4(["cob_bias_urls"]):::skipped
+    x9163647b1172bde4(["cob_bias_urls"]):::skipped --> x2cda8c4445b2e2a5["cob_html_downloads"]:::skipped
+    x3015a1c7f4959cd2(["cob_knowledge_store_location"]):::skipped --> x77f3df02d487dcfd(["cob_knowledge_store"]):::completed
+    xc19b8d3770409d33["cob_markdown_chunks"]:::skipped --> x77f3df02d487dcfd(["cob_knowledge_store"]):::completed
+    x1a53107f15848636(["local_gemma_embedding_model"]):::skipped --> x77f3df02d487dcfd(["cob_knowledge_store"]):::completed
+    x0b188fcdab66ebc1["cob_markdown_text"]:::skipped --> xc19b8d3770409d33["cob_markdown_chunks"]:::skipped
+    x9163647b1172bde4(["cob_bias_urls"]):::skipped --> xdd7abb1841098ba7["cob_markdown_files"]:::queued
+    x0b188fcdab66ebc1["cob_markdown_text"]:::skipped --> xdd7abb1841098ba7["cob_markdown_files"]:::queued
+    x9163647b1172bde4(["cob_bias_urls"]):::skipped --> x0b188fcdab66ebc1["cob_markdown_text"]:::skipped
+    x2cda8c4445b2e2a5["cob_html_downloads"]:::skipped --> x0b188fcdab66ebc1["cob_markdown_text"]:::skipped
     
   end
 ```
