@@ -1,16 +1,16 @@
-name: test targets workflow
+name: create cob store
 
 on:
-  pull_request:
-    branches: [main, master]
+  workflow_dispatch:
+
 
 jobs:
-  test-targets-workflow:
+  create-cob-store:
     runs-on: ubuntu-latest
     container: rocker/tidyverse:4.6.2
     timeout-minutes: 120
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       
       - name: Trust git repo
         run: |
@@ -25,7 +25,7 @@ jobs:
         uses: ai-action/setup-ollama@v2
 
       - name: Cache Ollama models
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: ~/.ollama
           key: ${{ runner.os }}-ollama-embeddinggemma-2:740m
@@ -55,3 +55,10 @@ jobs:
         run: |
           targets::tar_make()
         shell: Rscript {0}
+
+      - name: Upload cob vector database
+        uses: actions/upload-artifact@v7
+        with:
+          name: cob-knowledge
+          path: cob.duckdb
+          if-no-files-found: error
