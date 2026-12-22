@@ -88,7 +88,7 @@ output_targets <- tar_plan(
     name = cob_markdown_files,
     command = create_markdown_doc(
       markdown_text = as.character(cob_markdown_text), bias_url = cob_bias_urls,
-      directory = "cob-knowledge"
+      directory = "outputs/markdown"
     ),
     pattern = map(cob_markdown_text, cob_bias_urls)
   )

@@ -18,11 +18,17 @@
 create_cob_store <- function(chunks, location, model, overwrite = FALSE) {
   ## Shutdown any existing connection to CoB store ----
   if (file.exists(location)) {
-    duckdb::duckdb_shutdown(drv = duckdb::duckdb(dbdir = location))
+    duckdb::duckdb_shutdown(
+      drv = duckdb::duckdb(dbdir = location)
+    )
   }
 
   ## Shutdown created connection to prism store on exit ----
-  on.exit(duckdb::duckdb_shutdown(drv = duckdb::duckdb(dbdir = location)))
+  on.exit(
+    duckdb::duckdb_shutdown(
+      drv = duckdb::duckdb(dbdir = location)
+    )
+  )
 
   ## If document store doesn't exist or overwrite ----
   if (overwrite | !file.exists(location)) {
