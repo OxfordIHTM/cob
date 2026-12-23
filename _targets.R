@@ -76,6 +76,45 @@ llm_targets <- tar_plan(
 )
 
 
+## CoB knowledge bundle targets ----
+bundle_targets <- tar_plan(
+  cob_bundle_location = "cob-knowledge",
+
+  tar_target(
+    name = cob_knowledge_index_file,
+    command = okf_create_index(
+      md = cob_markdown_files, path = cob_bundle_location
+    ),
+    format = "file"
+  ),
+
+  tar_target(
+    name = cob_knowledge_concept_files,
+    command = okf_create_concept(
+      md = cob_markdown_files, path = cob_bundle_location
+    ),
+    pattern = map(cob_markdown_files),
+    format = "file"
+  ),
+
+  tar_target(
+    name = cob_knowledge_updates,
+    command = list(
+      list("2026-12-23" = "Initial bundle with 83 bias concepts")
+    )
+  ),
+
+  tar_target(
+    name = cob_knowledge_updates_log_file,
+    command = okf_create_log(
+      path = cob_bundle_location,
+      updates = cob_knowledge_updates
+    ),
+    format = "file"
+  )
+)
+
+
 ## Output targets ----
 output_targets <- tar_plan(
   tar_target(
