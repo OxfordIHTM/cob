@@ -1,11 +1,11 @@
-name: create cob markdown
+name: create cob bundle
 
 on:
   pull_request:
     branches: [main, master]
 
 jobs:
-  create-cob-markdown:
+  create-cob-bundle:
     runs-on: ubuntu-latest
     container: rocker/tidyverse:4.6.2
     timeout-minutes: 120
@@ -35,5 +35,12 @@ jobs:
         
       - name: Run workflow
         run: |
-          targets::tar_make(cob_markdown_files)
+          targets::tar_make(cob_knowledge_bundle)
         shell: Rscript {0}
+
+      - name: Upload CoB knowledge bundle
+        uses: actions/upload-artifact@v7
+        with:
+          path: cob-knowledge.zip
+          archive: false
+          retention-days: 5
