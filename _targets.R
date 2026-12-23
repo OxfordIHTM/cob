@@ -11,19 +11,19 @@ text_targets <- tar_plan(
   ### Create CoB website bias page index URLs ----
   tar_target(
     name = cob_page_index_urls,
-    command = create_cob_index_urls()
+    command = cob_create_index_urls()
   ),
 
   ### Get the website URLs for each bias page ----
   tar_target(
     name = cob_bias_urls,
-    command = get_cob_urls(page_index_url = cob_page_index_urls)
+    command = cob_get_urls(page_index_url = cob_page_index_urls)
   ),
 
   ### Download the HTML for each bias page ----
   tar_target(
     name = cob_html_downloads,
-    command = save_cob_html(url = cob_bias_urls, directory = "data-raw/html"),
+    command = cob_save_html(url = cob_bias_urls, directory = "data-raw/html"),
     pattern = map(cob_bias_urls),
     format = "file"
   ),
@@ -31,13 +31,7 @@ text_targets <- tar_plan(
   ### Extract the text as Markdown from each bias page ----
   tar_target(
     name = cob_markdown_text,
-    command = ragnar::read_as_markdown(
-      path = cob_html_downloads, origin = cob_bias_urls,
-      html_zap_selectors = c(
-        "header", "#mainMenu", ".table", ".table_content", ".btn.blue",
-        ".jll-article", ".widget", ".printonly", "#comments", "footer"
-      )
-    ),
+    command = cob_get_text(path = cob_html_downloads, origin = cob_bias_urls),
     pattern = map(cob_html_downloads, cob_bias_urls),
     iteration = "list"
   ),
@@ -65,7 +59,7 @@ llm_targets <- tar_plan(
   ### Insert the CoB markdown chunks into the knowledge store ----
   tar_target(
     name = cob_knowledge_store,
-    command = create_cob_store(
+    command = cob_create_store(
       chunks = cob_markdown_chunks,
       location = cob_knowledge_store_location,
       model = local_gemma_embedding_model,
@@ -81,36 +75,68 @@ bundle_targets <- tar_plan(
   cob_bundle_location = "cob-knowledge",
 
   tar_target(
-    name = cob_knowledge_index_file,
+    name = cob_knowledge_index_text,
     command = okf_create_index(
-      md = cob_markdown_files, path = cob_bundle_location
-    ),
-    format = "file"
+      md = cob_markdown_files, path = cob_bundle_location, write = FALSE
+    )
   ),
 
   tar_target(
-    name = cob_knowledge_concept_files,
+    name = cob_knowledge_concept_text,
     command = okf_create_concept(
-      md = cob_markdown_files, path = cob_bundle_location
+      md = cob_markdown_files, path = cob_bundle_location, write = FALSE
     ),
     pattern = map(cob_markdown_files),
-    format = "file"
+    iteration = "list"
   ),
 
   tar_target(
     name = cob_knowledge_updates,
     command = list(
-      list("2026-12-23" = "Initial bundle with 83 bias concepts")
+      list("2012-12-23" = "Edited the **Cite as** section of each bias markdown to reflect the correct URL for bias page."),
+      list("2026-12-22" = "Initial bundle with 83 bias concepts")
     )
   ),
 
   tar_target(
-    name = cob_knowledge_updates_log_file,
+    name = cob_knowledge_updates_log_text,
     command = okf_create_log(
       path = cob_bundle_location,
       updates = cob_knowledge_updates
+    )
+  ),
+
+  tar_target(
+    name = cob_knowledge_bundle,
+    command = okf_create_bundle(
+      location = cob_bundle_location,
+      md = cob_markdown_files,
+      index = cob_knowledge_index_text,
+      concept = cob_knowledge_concept_text,
+      updates = cob_knowledge_updates_log_text,
+      compressed = TRUE
+    )
+  )
+)
+
+
+## Citation targets ----
+cff_targets <- tar_plan(
+  tar_target(
+    name = cff_reference_text,
+    command = cff_create_entry(
+      md = cob_markdown_files,
+      url = cob_bias_urls
     ),
-    format = "file"
+    pattern = map(cob_markdown_files, cob_bias_urls)
+  ),
+
+  tar_target(
+    name = cff_citation,
+    command = cff_cite(
+      version = "0.0.0.9002",
+      references = cff_reference_text
+    )
   )
 )
 
@@ -119,7 +145,7 @@ bundle_targets <- tar_plan(
 output_targets <- tar_plan(
   tar_target(
     name = cob_markdown_files,
-    command = create_markdown_doc(
+    command = cob_create_markdown(
       markdown_text = cob_markdown_text, bias_url = cob_bias_urls,
       directory = "outputs/markdown"
     ),

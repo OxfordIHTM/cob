@@ -15,7 +15,7 @@
 #' @export
 #' 
 
-create_cob_store <- function(chunks, location, model, overwrite = FALSE) {
+cob_create_store <- function(chunks, location, model, overwrite = FALSE) {
   ## Shutdown any existing connection to CoB store ----
   if (file.exists(location)) {
     duckdb::duckdb_shutdown(

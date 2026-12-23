@@ -3,7 +3,7 @@
 #' 
 #' 
 
-create_cob_index_urls <- function(base_url = "https://catalogofbias.org/biases") {
+cob_create_index_urls <- function(base_url = "https://catalogofbias.org/biases") {
   pages <- seq_len(get_max_page(base_url))
 
   page_urls <- file.path(
