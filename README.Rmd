@@ -15,11 +15,11 @@ knitr::opts_chunk$set(
 
 <!-- badges: start -->
 [![Project Status: WIP – Initial development is in progress, but there has not yet been a stable, usable release suitable for the public.](https://www.repostatus.org/badges/latest/wip.svg)](https://www.repostatus.org/#wip)
-[![version](https://img.shields.io/badge/version-v0.0.0.9000-orange)](https://github.com/OxfordIHTM/seypol/releases/tag/v0.0.0.9000)
+[![version](https://img.shields.io/badge/version-v0.0.0.9001-orange)](https://github.com/OxfordIHTM/seypol/releases/tag/v0.0.0.9001)
 [![License for code](https://img.shields.io/badge/license_for_code-GPL3.0-blue)](https://opensource.org/licenses/gpl-3.0.html)
 [![License for written text](https://img.shields.io/badge/license_for_writing-CC_BY_4.0-blue)](https://creativecommons.org/licenses/by/4.0/)
 [![License for data](https://img.shields.io/badge/license_for_data-CC0-blue)](https://creativecommons.org/public-domain/cc0/)
-[![test targets workflow](https://github.com/OxfordIHTM/cob/actions/workflows/test-targets-workflow.yml/badge.svg?branch=main)](https://github.com/OxfordIHTM/cob/actions/workflows/test-targets-workflow.yml)
+[![create cob markdown](https://github.com/OxfordIHTM/cob/actions/workflows/create-cob-markdown.yml/badge.svg)](https://github.com/OxfordIHTM/cob/actions/workflows/create-cob-markdown.yml)
 [![DOI](https://zenodo.org/badge/github/1505572584.svg)](https://doi.org/10.5281/zenodo.25543538)
 <!-- badges: end -->
 

@@ -16,3 +16,5 @@ outputs/markdown/*.md
 
 *.duckdb
 *.duckdb.wal
+
+cob-knowledge
