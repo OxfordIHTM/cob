@@ -8,7 +8,7 @@
 [![Project Status: WIP – Initial development is in progress, but there
 has not yet been a stable, usable release suitable for the
 public.](https://www.repostatus.org/badges/latest/wip.svg)](https://www.repostatus.org/#wip)
-[![version](https://img.shields.io/badge/version-v0.0.0.9002-orange)](https://github.com/OxfordIHTM/seypol/releases/tag/v0.0.0.9002)
+[![version](https://img.shields.io/badge/version-v0.0.0.9003-orange)](https://github.com/OxfordIHTM/seypol/releases/tag/v0.0.0.9003)
 [![License for
 code](https://img.shields.io/badge/license_for_code-GPL3.0-blue)](https://opensource.org/licenses/gpl-3.0.html)
 [![License for written
@@ -172,8 +172,10 @@ your local machine.
 ollama pull embeddinggemma-2:740m
 ```
 
-the required random access memory (RAM) size for this model is only
-1.3GB so a machine with at least 8GB of RAM will be recommended.
+The required random access memory (RAM) size for this model is only
+1.3GB so a machine with at least 8GB of RAM will be recommended. This
+embedding model can be used in a machine without a graphical processing
+unit (GPU).
 
 ### R version
 
@@ -208,25 +210,25 @@ graph LR
   style Graph fill:#FFFFFF00,stroke:#000000;
   subgraph Graph
     direction LR
-    x50c76526354b738d["cff_reference_text"]:::queued --> x494b3dce67df3682(["cff_citation"]):::queued
-    x9163647b1172bde4(["cob_bias_urls"]):::skipped --> x50c76526354b738d["cff_reference_text"]:::queued
-    xdd7abb1841098ba7["cob_markdown_files"]:::skipped --> x50c76526354b738d["cff_reference_text"]:::queued
+    x50c76526354b738d["cff_reference_text"]:::skipped --> x494b3dce67df3682(["cff_citation"]):::completed
+    x9163647b1172bde4(["cob_bias_urls"]):::skipped --> x50c76526354b738d["cff_reference_text"]:::skipped
+    xdd7abb1841098ba7["cob_markdown_files"]:::skipped --> x50c76526354b738d["cff_reference_text"]:::skipped
     x740727bfb2bb4dbf(["cob_page_index_urls"]):::skipped --> x9163647b1172bde4(["cob_bias_urls"]):::skipped
     x9163647b1172bde4(["cob_bias_urls"]):::skipped --> x2cda8c4445b2e2a5["cob_html_downloads"]:::skipped
-    x8bc787d78b2d8fca(["cob_knowledge_index_text"]):::skipped --> xaaa6ad3652b48e49(["cob_knowledge_bundle"]):::skipped
-    x128c5da33d56f2a5(["cob_bundle_location"]):::skipped --> xaaa6ad3652b48e49(["cob_knowledge_bundle"]):::skipped
-    x84442cc8ba0f32ad["cob_knowledge_concept_text"]:::skipped --> xaaa6ad3652b48e49(["cob_knowledge_bundle"]):::skipped
-    xdd7abb1841098ba7["cob_markdown_files"]:::skipped --> xaaa6ad3652b48e49(["cob_knowledge_bundle"]):::skipped
-    x70b7b93046583b3d(["cob_knowledge_updates_log_text"]):::skipped --> xaaa6ad3652b48e49(["cob_knowledge_bundle"]):::skipped
-    x128c5da33d56f2a5(["cob_bundle_location"]):::skipped --> x84442cc8ba0f32ad["cob_knowledge_concept_text"]:::skipped
-    xdd7abb1841098ba7["cob_markdown_files"]:::skipped --> x84442cc8ba0f32ad["cob_knowledge_concept_text"]:::skipped
-    xdd7abb1841098ba7["cob_markdown_files"]:::skipped --> x8bc787d78b2d8fca(["cob_knowledge_index_text"]):::skipped
-    x128c5da33d56f2a5(["cob_bundle_location"]):::skipped --> x8bc787d78b2d8fca(["cob_knowledge_index_text"]):::skipped
+    x8bc787d78b2d8fca(["cob_knowledge_index_text"]):::queued --> xaaa6ad3652b48e49(["cob_knowledge_bundle"]):::queued
+    x128c5da33d56f2a5(["cob_bundle_location"]):::queued --> xaaa6ad3652b48e49(["cob_knowledge_bundle"]):::queued
+    x84442cc8ba0f32ad["cob_knowledge_concept_text"]:::queued --> xaaa6ad3652b48e49(["cob_knowledge_bundle"]):::queued
+    xdd7abb1841098ba7["cob_markdown_files"]:::skipped --> xaaa6ad3652b48e49(["cob_knowledge_bundle"]):::queued
+    x70b7b93046583b3d(["cob_knowledge_updates_log_text"]):::queued --> xaaa6ad3652b48e49(["cob_knowledge_bundle"]):::queued
+    x128c5da33d56f2a5(["cob_bundle_location"]):::queued --> x84442cc8ba0f32ad["cob_knowledge_concept_text"]:::queued
+    xdd7abb1841098ba7["cob_markdown_files"]:::skipped --> x84442cc8ba0f32ad["cob_knowledge_concept_text"]:::queued
+    xdd7abb1841098ba7["cob_markdown_files"]:::skipped --> x8bc787d78b2d8fca(["cob_knowledge_index_text"]):::queued
+    x128c5da33d56f2a5(["cob_bundle_location"]):::queued --> x8bc787d78b2d8fca(["cob_knowledge_index_text"]):::queued
     x3015a1c7f4959cd2(["cob_knowledge_store_location"]):::queued --> x77f3df02d487dcfd(["cob_knowledge_store"]):::queued
     xc19b8d3770409d33["cob_markdown_chunks"]:::queued --> x77f3df02d487dcfd(["cob_knowledge_store"]):::queued
     x1a53107f15848636(["local_gemma_embedding_model"]):::queued --> x77f3df02d487dcfd(["cob_knowledge_store"]):::queued
-    x128c5da33d56f2a5(["cob_bundle_location"]):::skipped --> x70b7b93046583b3d(["cob_knowledge_updates_log_text"]):::skipped
-    x24bec14b4ed8638e(["cob_knowledge_updates"]):::skipped --> x70b7b93046583b3d(["cob_knowledge_updates_log_text"]):::skipped
+    x128c5da33d56f2a5(["cob_bundle_location"]):::queued --> x70b7b93046583b3d(["cob_knowledge_updates_log_text"]):::queued
+    x24bec14b4ed8638e(["cob_knowledge_updates"]):::queued --> x70b7b93046583b3d(["cob_knowledge_updates_log_text"]):::queued
     x0b188fcdab66ebc1["cob_markdown_text"]:::skipped --> xc19b8d3770409d33["cob_markdown_chunks"]:::queued
     x9163647b1172bde4(["cob_bias_urls"]):::skipped --> xdd7abb1841098ba7["cob_markdown_files"]:::skipped
     x0b188fcdab66ebc1["cob_markdown_text"]:::skipped --> xdd7abb1841098ba7["cob_markdown_files"]:::skipped
@@ -253,6 +255,16 @@ license. All data is released under a
 ## Citation
 
 If you use the code, text, and/or data provided in this repository in
-your work/research, please cite this work using the suggested
-appropriate citation provided in
+your work/research, please cite both this work and the corresponding
+bias reference/s using the suggested appropriate citation and references
+provided in
 [CITATION.cff](https://github.com/OxfordIHTM/cob/blob/main/CITATION.cff).
+
+## Disclaimer
+
+This project is an independent effort by [Oxford
+iHealth](https://oxford-ihtm.io). This project is not recognised by the
+Catalogue of Bias Collaboration. Any issues or problems arising from
+using the outputs of this project are the responsibility of the authors
+and maintainers of this project and should be addressed to them
+accordingly and not to the Catalogue of Bias Collaboration.
