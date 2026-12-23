@@ -15,7 +15,7 @@ knitr::opts_chunk$set(
 
 <!-- badges: start -->
 [![Project Status: WIP – Initial development is in progress, but there has not yet been a stable, usable release suitable for the public.](https://www.repostatus.org/badges/latest/wip.svg)](https://www.repostatus.org/#wip)
-[![version](https://img.shields.io/badge/version-v0.0.0.9002-orange)](https://github.com/OxfordIHTM/seypol/releases/tag/v0.0.0.9002)
+[![version](https://img.shields.io/badge/version-v0.0.0.9003-orange)](https://github.com/OxfordIHTM/seypol/releases/tag/v0.0.0.9003)
 [![License for code](https://img.shields.io/badge/license_for_code-GPL3.0-blue)](https://opensource.org/licenses/gpl-3.0.html)
 [![License for written text](https://img.shields.io/badge/license_for_writing-CC_BY_4.0-blue)](https://creativecommons.org/licenses/by/4.0/)
 [![License for data](https://img.shields.io/badge/license_for_data-CC0-blue)](https://creativecommons.org/public-domain/cc0/)
@@ -106,7 +106,7 @@ Once `ollama` is installed, pull the `embeddinggemma-2:740m` model into your loc
 ollama pull embeddinggemma-2:740m
 ```
 
-the required random access memory (RAM) size for this model is only 1.3GB so a machine with at least 8GB of RAM will be recommended.
+The required random access memory (RAM) size for this model is only 1.3GB so a machine with at least 8GB of RAM will be recommended. This embedding model can be used in a machine without a graphical processing unit (GPU).
 
 ### R version
 
@@ -151,4 +151,8 @@ All code in this project is released under a [GPL-3.0](https://www.gnu.org/licen
 
 ## Citation
 
-If you use the code, text, and/or data provided in this repository in your work/research, please cite this work using the suggested appropriate citation provided in [CITATION.cff](https://github.com/OxfordIHTM/cob/blob/main/CITATION.cff).
+If you use the code, text, and/or data provided in this repository in your work/research, please cite both this work and the corresponding bias reference/s using the suggested appropriate citation and references provided in [CITATION.cff](https://github.com/OxfordIHTM/cob/blob/main/CITATION.cff).
+
+## Disclaimer
+
+This project is an independent effort by [Oxford iHealth](https://oxford-ihtm.io). This project is not recognised by the Catalogue of Bias Collaboration. Any issues or problems arising from using the outputs of this project are the responsibility of the authors and maintainers of this project and should be addressed to them accordingly and not to the Catalogue of Bias Collaboration.

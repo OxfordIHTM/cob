@@ -25,7 +25,7 @@ cff_cite <- function(version,
     paste0("version: ", version),
     "identifiers:",
     "  - type: doi",
-    "    value: 10.5281/zenodo.24822760",
+    "    value: 10.5281/zenodo.25543539",
     "references:",
     references
   )

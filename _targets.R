@@ -134,7 +134,7 @@ cff_targets <- tar_plan(
   tar_target(
     name = cff_citation,
     command = cff_cite(
-      version = "0.0.0.9002",
+      version = "0.0.0.9003",
       references = cff_reference_text
     )
   )
