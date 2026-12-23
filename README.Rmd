@@ -19,7 +19,7 @@ knitr::opts_chunk$set(
 [![License for code](https://img.shields.io/badge/license_for_code-GPL3.0-blue)](https://opensource.org/licenses/gpl-3.0.html)
 [![License for written text](https://img.shields.io/badge/license_for_writing-CC_BY_4.0-blue)](https://creativecommons.org/licenses/by/4.0/)
 [![License for data](https://img.shields.io/badge/license_for_data-CC0-blue)](https://creativecommons.org/public-domain/cc0/)
-[![create cob markdown](https://github.com/OxfordIHTM/cob/actions/workflows/create-cob-markdown.yml/badge.svg)](https://github.com/OxfordIHTM/cob/actions/workflows/create-cob-markdown.yml)
+[![create cob bundle](https://github.com/OxfordIHTM/cob/actions/workflows/create-cob-bundle.yml/badge.svg)](https://github.com/OxfordIHTM/cob/actions/workflows/create-cob-bundle.yml)
 [![DOI](https://zenodo.org/badge/github/1505572584.svg)](https://doi.org/10.5281/zenodo.25543538)
 <!-- badges: end -->
 

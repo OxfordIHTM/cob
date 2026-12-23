@@ -16,7 +16,7 @@ text](https://img.shields.io/badge/license_for_writing-CC_BY_4.0-blue)](https://
 [![License for
 data](https://img.shields.io/badge/license_for_data-CC0-blue)](https://creativecommons.org/public-domain/cc0/)
 [![create cob
-markdown](https://github.com/OxfordIHTM/cob/actions/workflows/create-cob-markdown.yml/badge.svg)](https://github.com/OxfordIHTM/cob/actions/workflows/create-cob-markdown.yml)
+bundle](https://github.com/OxfordIHTM/cob/actions/workflows/create-cob-bundle.yml/badge.svg)](https://github.com/OxfordIHTM/cob/actions/workflows/create-cob-bundle.yml)
 [![DOI](https://zenodo.org/badge/github/1505572584.svg)](https://doi.org/10.5281/zenodo.25543538)
 <!-- badges: end -->
 
@@ -208,25 +208,25 @@ graph LR
   style Graph fill:#FFFFFF00,stroke:#000000;
   subgraph Graph
     direction LR
-    x50c76526354b738d["cff_reference_text"]:::skipped --> x494b3dce67df3682(["cff_citation"]):::completed
-    x9163647b1172bde4(["cob_bias_urls"]):::skipped --> x50c76526354b738d["cff_reference_text"]:::skipped
-    xdd7abb1841098ba7["cob_markdown_files"]:::skipped --> x50c76526354b738d["cff_reference_text"]:::skipped
+    x50c76526354b738d["cff_reference_text"]:::queued --> x494b3dce67df3682(["cff_citation"]):::queued
+    x9163647b1172bde4(["cob_bias_urls"]):::skipped --> x50c76526354b738d["cff_reference_text"]:::queued
+    xdd7abb1841098ba7["cob_markdown_files"]:::skipped --> x50c76526354b738d["cff_reference_text"]:::queued
     x740727bfb2bb4dbf(["cob_page_index_urls"]):::skipped --> x9163647b1172bde4(["cob_bias_urls"]):::skipped
     x9163647b1172bde4(["cob_bias_urls"]):::skipped --> x2cda8c4445b2e2a5["cob_html_downloads"]:::skipped
-    x8bc787d78b2d8fca(["cob_knowledge_index_text"]):::queued --> xaaa6ad3652b48e49(["cob_knowledge_bundle"]):::queued
-    x128c5da33d56f2a5(["cob_bundle_location"]):::queued --> xaaa6ad3652b48e49(["cob_knowledge_bundle"]):::queued
-    x84442cc8ba0f32ad["cob_knowledge_concept_text"]:::queued --> xaaa6ad3652b48e49(["cob_knowledge_bundle"]):::queued
-    xdd7abb1841098ba7["cob_markdown_files"]:::skipped --> xaaa6ad3652b48e49(["cob_knowledge_bundle"]):::queued
-    x70b7b93046583b3d(["cob_knowledge_updates_log_text"]):::queued --> xaaa6ad3652b48e49(["cob_knowledge_bundle"]):::queued
-    x128c5da33d56f2a5(["cob_bundle_location"]):::queued --> x84442cc8ba0f32ad["cob_knowledge_concept_text"]:::queued
-    xdd7abb1841098ba7["cob_markdown_files"]:::skipped --> x84442cc8ba0f32ad["cob_knowledge_concept_text"]:::queued
-    xdd7abb1841098ba7["cob_markdown_files"]:::skipped --> x8bc787d78b2d8fca(["cob_knowledge_index_text"]):::queued
-    x128c5da33d56f2a5(["cob_bundle_location"]):::queued --> x8bc787d78b2d8fca(["cob_knowledge_index_text"]):::queued
+    x8bc787d78b2d8fca(["cob_knowledge_index_text"]):::skipped --> xaaa6ad3652b48e49(["cob_knowledge_bundle"]):::skipped
+    x128c5da33d56f2a5(["cob_bundle_location"]):::skipped --> xaaa6ad3652b48e49(["cob_knowledge_bundle"]):::skipped
+    x84442cc8ba0f32ad["cob_knowledge_concept_text"]:::skipped --> xaaa6ad3652b48e49(["cob_knowledge_bundle"]):::skipped
+    xdd7abb1841098ba7["cob_markdown_files"]:::skipped --> xaaa6ad3652b48e49(["cob_knowledge_bundle"]):::skipped
+    x70b7b93046583b3d(["cob_knowledge_updates_log_text"]):::skipped --> xaaa6ad3652b48e49(["cob_knowledge_bundle"]):::skipped
+    x128c5da33d56f2a5(["cob_bundle_location"]):::skipped --> x84442cc8ba0f32ad["cob_knowledge_concept_text"]:::skipped
+    xdd7abb1841098ba7["cob_markdown_files"]:::skipped --> x84442cc8ba0f32ad["cob_knowledge_concept_text"]:::skipped
+    xdd7abb1841098ba7["cob_markdown_files"]:::skipped --> x8bc787d78b2d8fca(["cob_knowledge_index_text"]):::skipped
+    x128c5da33d56f2a5(["cob_bundle_location"]):::skipped --> x8bc787d78b2d8fca(["cob_knowledge_index_text"]):::skipped
     x3015a1c7f4959cd2(["cob_knowledge_store_location"]):::queued --> x77f3df02d487dcfd(["cob_knowledge_store"]):::queued
     xc19b8d3770409d33["cob_markdown_chunks"]:::queued --> x77f3df02d487dcfd(["cob_knowledge_store"]):::queued
     x1a53107f15848636(["local_gemma_embedding_model"]):::queued --> x77f3df02d487dcfd(["cob_knowledge_store"]):::queued
-    x128c5da33d56f2a5(["cob_bundle_location"]):::queued --> x70b7b93046583b3d(["cob_knowledge_updates_log_text"]):::queued
-    x24bec14b4ed8638e(["cob_knowledge_updates"]):::queued --> x70b7b93046583b3d(["cob_knowledge_updates_log_text"]):::queued
+    x128c5da33d56f2a5(["cob_bundle_location"]):::skipped --> x70b7b93046583b3d(["cob_knowledge_updates_log_text"]):::skipped
+    x24bec14b4ed8638e(["cob_knowledge_updates"]):::skipped --> x70b7b93046583b3d(["cob_knowledge_updates_log_text"]):::skipped
     x0b188fcdab66ebc1["cob_markdown_text"]:::skipped --> xc19b8d3770409d33["cob_markdown_chunks"]:::queued
     x9163647b1172bde4(["cob_bias_urls"]):::skipped --> xdd7abb1841098ba7["cob_markdown_files"]:::skipped
     x0b188fcdab66ebc1["cob_markdown_text"]:::skipped --> xdd7abb1841098ba7["cob_markdown_files"]:::skipped
