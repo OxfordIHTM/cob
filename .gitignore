@@ -18,3 +18,4 @@ outputs/markdown/*.md
 *.duckdb.wal
 
 cob-knowledge
+cob-knowledge.zip

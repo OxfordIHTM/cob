@@ -2,9 +2,12 @@
 #' Create OKF index.md file
 #' 
 #' @param md Path to CoB bias Markdown files.
-#' @param path File path for the `index.md` file.
+#' @param path Directory path for the `index.md` file.
+#' @param write Logical. Should `index.md` file be written to file? Default is
+#'   FALSE.
 #' 
-#' @returns File path of the created `index.md` file.
+#' @returns File path of the created `index.md` file if `write = TRUE`. Otherwise,
+#'   a character vector of the text for the `index.md` Markdown file.
 #' 
 #' @author Ernest Guevarra
 #' 
@@ -14,7 +17,7 @@
 #' @export
 #' 
 
-okf_create_index <- function(md, path) {
+okf_create_index <- function(md, path, write = FALSE) {
   file_paths <- file.path(".", basename(md))
 
   index_path <- file.path(path, "index.md")
@@ -43,7 +46,10 @@ okf_create_index <- function(md, path) {
     strsplit(split = "\n") |>
     unlist()
 
-  writeLines(text = index_text, con = index_path)
-
-  index_path
+  if (write) {
+    writeLines(text = index_text, con = index_path)
+    index_path
+  } else {
+    index_text
+  }
 }

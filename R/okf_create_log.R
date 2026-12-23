@@ -2,9 +2,12 @@
 #' Create OKF log.md file
 #' 
 #' @param path File path for the `log.md` file.
-#' @param updates A character vector of updates to the CoB OKF bundle.
+#' @param updates A list of updates to the CoB OKF bundle.
+#' @param write Logical. Should `log.md` file be written to file? Default is
+#'   FALSE.
 #' 
-#' @returns File path of the created `log.md` file.
+#' @returns File path of the created `log.md` file if `write = TRUE`. Otherwise,
+#'   a character vector of text for `log.md`. 
 #' 
 #' @author Ernest Guevarra
 #' 
@@ -14,7 +17,7 @@
 #' @export
 #' 
 
-okf_create_log <- function(path, updates) {
+okf_create_log <- function(path, updates, write = FALSE) {
   log_path <- file.path(path, "log.md")
 
   log_text <- paste0(
@@ -34,7 +37,10 @@ okf_create_log <- function(path, updates) {
     strsplit(split = "\n") |>
     unlist()
   
-  writeLines(text = log_text, con = log_path)
-  
-  log_path
+  if (write) {
+    writeLines(text = log_text, con = log_path)
+    log_path
+  } else {
+    log_text
+  }
 }

@@ -10,7 +10,7 @@
 #' @export
 #' 
 
-get_cob_url <- function(page_index_url) {
+cob_get_url <- function(page_index_url) {
   .session <- rvest::session(page_index_url)
 
   bias_urls <- .session |>
@@ -26,10 +26,10 @@ get_cob_url <- function(page_index_url) {
 #' @export
 #'
 
-get_cob_urls <- function(page_index_url) {
+cob_get_urls <- function(page_index_url) {
   lapply(
     X = page_index_url,
-    FUN = get_cob_url
+    FUN = cob_get_url
   ) |>
     unlist()
 }

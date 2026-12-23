@@ -12,104 +12,1113 @@ contact:
 title: "cob: A machine-actionable knowledge base of the Catalogue of Bias"
 repository-code: https://github.com/OxfordIHTM/cob
 license: GPL-3.0-or-later
-date-released: 2026-12-22
-version: 0.0.0.9001
+date-released: 2026-12-23
+version: 0.0.0.9002
 identifiers:
   - type: doi
     value: 10.5281/zenodo.24822760
 references:
-  - authors:
-      - name: Catalogue of Bias Collaboration
-        website: https://catalogofbias.org/
-      - family-names: Spencer
-        given-names: EA
-      - family-names: Heneghan
-        given-names: C
-      - family-names: Aronson
-        given-names: JK
-    type: generic
-    title: "Adherence Bias"
-    collection-title: Catalogue of Bias
-    year: "2023"
-    url: https://catalogofbias.org/biases/adherence-bias/
-  - authors:
-      - name: Catalogue of Bias Collaboration
-        website: https://catalogofbias.org/
-      - family-names: Spencer
-        given-names: EA
-      - family-names: Aronson
-        given-names: JK
-      - family-names: Nunan
-        given-names: D
-      - family-names: Heneghan
-        given-names: C
-    type: generic
-    title: "Berkson's Bias"
-    collection-title: Catalogue of Bias
-    year: "2018"
-    url: www.catalogueofbiases.org/biases/admission-rate-berkson-bias
-  - authors:
-      - name: Catalogue of Bias Collaboration
-        website: https://catalogofbias.org/
-      - family-names: Wu
-        given-names: AD
-      - family-names: McPherson
-        given-names: K
-    type: generic
-    title: "Affiliation Bias"
-    collection-title: Catalogue of Bias
-    year: "2026"
-    url: https://catalogofbias.org/biases/affiliation-bias/
-  - authors:
-      - name: Catalogue of Bias Collaboration
-        website: https://catalogofbias.org/
-      - family-names: Spencer
-        given-names: EA
-      - family-names: Heneghan
-        given-names: C
-      - family-names: Nunan
-        given-names: D
-    type: generic
-    title: "Allocation Bias"
-    collection-title: Catalogue of Bias
-    year: "2017"
-    url: https://catalogofbias.org/biases/allocation-bias/
-  - authors:
-      - name: Catalogue of Bias Collaboration
-        website: https://catalogofbias.org/
-      - family-names: Spencer
-        given-names: EA
-      - family-names: Heneghan
-        given-names: C
-    type: generic
-    title: "All’s well literature bias"
-    collection-title: Catalogue of Bias
-    year: "2018"
-    url: https://catalogofbias.org/biases/alls-well-literature-bias/
-  - authors:
-      - name: Catalogue of Bias Collaboration
-        website: https://catalogofbias.org/
-      - family-names: Brassey
-        given-names: J
-      - family-names: Mahtani
-        given-names: KR
-      - family-names: Spencer
-        given-names: EA
-    type: generic
-    title: "Apprehension bias"
-    collection-title: Catalogue of Bias
-    year: "2019"
-    url: https://catalogofbias.org/biases/apprehension-bias/
-  - authors:
-      - name: Catalogue of Bias Collaboration
-        website: https://catalogofbias.org/
-      - family-names: Spencer
-        given-names: EA
-      - family-names: Brassey
-        given-names: J
-    type: generic
-    title: "Ascertainment bias"
-    collection-title: Catalogue of Bias
-    year: "2017"
-    url: https://catalogofbias.org/biases/ascertainment-bias/
-
+- type: generic
+  title: Adherence bias
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/adherence-bias/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Spencer
+    given-names: EA
+  - family-names: Heneghan
+    given-names: C
+  - family-names: Aronson
+    given-names: JK
+  year: 2023
+- type: generic
+  title: Berkson’s bias
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/admission-rate-bias/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Spencer
+    given-names: EA
+  - family-names: Aronson
+    given-names: JK
+  - family-names: Nunan
+    given-names: D
+  - family-names: Heneghan
+    given-names: C
+  year: 2018
+- type: generic
+  title: Affiliation Bias
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/affiliation-bias/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Wu
+    given-names: AD
+  - family-names: McPherson
+    given-names: K
+  year: 2026
+- type: generic
+  title: All’s well literature bias
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/alls-well-literature-bias/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Spencer
+    given-names: EA
+  - family-names: Heneghan
+    given-names: C
+  year: 2018
+- type: generic
+  title: Allocation bias
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/allocation-bias/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Spencer
+    given-names: EA
+  - family-names: Heneghan
+    given-names: C
+  - family-names: Nunan
+    given-names: D
+  year: 2017
+- type: generic
+  title: Apprehension bias
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/apprehension-bias/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Brassey
+    given-names: J
+  - family-names: Mahtani
+    given-names: KR
+  - family-names: Spencer
+    given-names: EA
+  year: 2019
+- type: generic
+  title: Ascertainment bias
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/ascertainment-bias/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Spencer
+    given-names: EA
+  - family-names: Brassey
+    given-names: J
+  year: 2017
+- type: generic
+  title: Attrition bias
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/attrition-bias/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Bankhead
+    given-names: C
+  - family-names: Aronson
+    given-names: JK
+  - family-names: Nunan
+    given-names: D
+  year: 2017
+- type: generic
+  title: Availability bias
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/availability-bias/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Banerjee
+    given-names: A
+  - family-names: Nunan
+    given-names: D
+  year: 2019
+- type: generic
+  title: Biases of rhetoric
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/biases-of-rhetoric/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Heneghan
+    given-names: C
+  - family-names: Spencer
+    given-names: EA
+  year: 2017
+- type: generic
+  title: Centripetal bias
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/centripetal-bias/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Heneghan
+    given-names: Carl
+  year: 2019
+- type: generic
+  title: Channelling bias
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/channelling-bias/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: McFadden
+    given-names: EC
+  - family-names: Woodward
+    given-names: KJ
+  - family-names: Rickard
+    given-names: L
+  year: 2026
+- type: generic
+  title: Chronological bias
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/chronological-bias/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Spencer
+    given-names: EA
+  - family-names: Heneghan
+    given-names: C
+  year: 2017
+- type: generic
+  title: Citation bias
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/citation-bias/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Mahtani
+    given-names: KR
+  - family-names: Aronson
+    given-names: JK
+  - family-names: Brassey
+    given-names: J
+  - family-names: Heneghan
+    given-names: C
+  - family-names: Nunan
+    given-names: D
+  year: 2026
+- type: generic
+  title: Collider bias
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/collider-bias/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Lee
+    given-names: H
+  - family-names: Aronson
+    given-names: JK
+  - family-names: Nunan
+    given-names: D
+  year: 2019
+- type: generic
+  title: Compliance bias
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/compliance-bias/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Spencer
+    given-names: EA
+  - family-names: Heneghan
+    given-names: C
+  year: 2018
+- type: generic
+  title: Confirmation bias
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/confirmation-bias/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Spencer
+    given-names: EA
+  - family-names: Heneghan
+    given-names: C
+  year: 2018
+- type: generic
+  title: Confounding
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/confounding/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Aronson
+    given-names: JK
+  - family-names: Bankhead
+    given-names: C
+  - family-names: Nunan
+    given-names: D
+  year: 2018
+- type: generic
+  title: Confounding by indication
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/confounding-by-indication/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Aronson
+    given-names: JK
+  - family-names: Bankhead
+    given-names: C
+  - family-names: Mahtani
+    given-names: KR
+  - family-names: Nunan
+    given-names: D
+  year: 2018
+- type: generic
+  title: Data-dredging Bias
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/data-dredging-bias/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Erasmus
+    given-names: A
+  - family-names: Holman
+    given-names: B
+  - family-names: Ioannidis
+    given-names: JPA
+  year: 2020
+- type: generic
+  title: Detection bias
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/detection-bias/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: O’Sullivan
+    given-names: J
+  - family-names: Banerjee
+    given-names: A
+  - family-names: Pluddemann
+    given-names: A
+  year: 2017
+- type: generic
+  title: Diagnostic access bias
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/diagnostic-access-bias/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Banerjee
+    given-names: A
+  - family-names: O’Sullivan
+    given-names: J
+  - family-names: Pluddemann
+    given-names: A
+  - family-names: Spencer
+    given-names: EA
+  year: 2017
+- type: generic
+  title: Diagnostic suspicion bias
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/diagnostic-suspicion-bias/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Banerjee
+    given-names: A
+  - family-names: Pluddemann
+    given-names: A
+  - family-names: O’Sullivan
+    given-names: J
+  year: 2017
+- type: generic
+  title: Differential reference bias
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/differential-reference-bias/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Plüddemann
+    given-names: A
+  - family-names: McCall
+    given-names: M
+  year: 2019
+- type: generic
+  title: Early stopping bias
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/early-stopping-bias/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Woodward
+    given-names: KJ
+  - family-names: Butler
+    given-names: AR
+  year: 2025
+- type: generic
+  title: Editor bias
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/editor-bias/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Knight
+    given-names: E
+  - family-names: Swinburn
+    given-names: T
+  - family-names: Nunan
+    given-names: D
+  year: 2026
+- type: generic
+  title: Eminence Bias
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/eminence-bias/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Devito
+    given-names: Nicholas J.
+  year: 2026
+- type: generic
+  title: End-digit preference bias
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/end-digit-preference-bias/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: McFadden
+    given-names: EC
+  - family-names: Rickard
+    given-names: L
+  year: 2026
+- type: generic
+  title: Hawthorne effect
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/hawthorne-effect/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Spencer
+    given-names: EA
+  - family-names: Mahtani
+    given-names: K
+  year: 2017
+- type: generic
+  title: Healthy User Bias
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/healthy-user-bias/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Wu
+    given-names: AD
+  - family-names: Knight
+    given-names: E
+  - family-names: Yang
+    given-names: X
+  year: 2026
+- type: generic
+  title: Hot stuff bias
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/hot-stuff-bias/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Aronson
+    given-names: JK
+  - family-names: Bankhead
+    given-names: C
+  - family-names: Nunan
+    given-names: D
+  year: 2017
+- type: generic
+  title: Hypothetical Bias
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/hypothetical-bias/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Buckell
+    given-names: J
+  - family-names: Buchanan
+    given-names: J
+  - family-names: Wordsworth
+    given-names: S
+  - family-names: Becker
+    given-names: F
+  - family-names: Morrell
+    given-names: L
+  - family-names: Roope
+    given-names: L
+  - family-names: Kaur
+    given-names: A
+  - family-names: Abel
+    given-names: L
+  year: 2020
+- type: generic
+  title: Immortal time bias
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/immortal-time-bias/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Lee
+    given-names: H
+  - family-names: Nunan
+    given-names: D
+  year: 2020
+- type: generic
+  title: Incorporation bias
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/incorporation-bias/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Plüddemann
+    given-names: Annette
+  - family-names: McCall
+    given-names: Marcy
+  year: 2019
+- type: generic
+  title: Industry Sponsorship bias
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/industry-sponsorship-bias/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Holman
+    given-names: B
+  - family-names: Bero
+    given-names: L
+  - family-names: Mintzes
+    given-names: B
+  year: 2019
+- type: generic
+  title: Information bias
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/information-bias/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Bankhead
+    given-names: CR
+  - family-names: Spencer
+    given-names: EA
+  - family-names: Nunan
+    given-names: D
+  year: 2019
+- type: generic
+  title: Informed Presence Bias
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/informed-presence-bias/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Spencer
+    given-names: EA
+  - family-names: O’Sullivan
+    given-names: J
+  year: 2017
+- type: generic
+  title: Insensitive measure bias
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/insensitive-measure-bias/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Heneghan
+    given-names: C
+  - family-names: Brassey
+    given-names: J
+  year: 2019
+- type: generic
+  title: Lack of blinding
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/lack-of-blinding/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Nunan
+    given-names: D
+  - family-names: Heneghan
+    given-names: C
+  year: 2018
+- type: generic
+  title: Language bias
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/language-bias/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Brassey
+    given-names: J
+  - family-names: Spencer
+    given-names: EA
+  - family-names: Heneghan
+    given-names: C
+  year: 2017
+- type: generic
+  title: Lead time bias
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/lead-time-bias/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Oke
+    given-names: J
+  - family-names: Fanshawe
+    given-names: T
+  - family-names: Nunan
+    given-names: D
+  year: 2021
+- type: generic
+  title: Length time bias
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/length-time-bias/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Oke
+    given-names: JL
+  - family-names: Pluddemann
+    given-names: A
+  year: 2025
+- type: generic
+  title: Mimicry bias
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/mimicry-bias/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Spencer
+    given-names: EA
+  - family-names: Heneghan
+    given-names: C
+  year: 2017
+- type: generic
+  title: Misclassification bias
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/misclassification-bias/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Spencer
+    given-names: EA
+  - family-names: Mahtani
+    given-names: KR
+  - family-names: Brassey
+    given-names: J
+  - family-names: Heneghan
+    given-names: C
+  year: 2018
+- type: generic
+  title: Nepotism bias
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/nepotism-bias/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Fontes
+    given-names: LES
+  - family-names: Nunan
+    given-names: D
+  year: 2026
+- type: generic
+  title: Non-contemporaneous control bias
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/non-contemporaneous-control-bias/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Spencer
+    given-names: EA
+  - family-names: Brassey
+    given-names: JR
+  - family-names: Heneghan
+    given-names: C
+  year: 2017
+- type: generic
+  title: Non-response bias
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/non-response-bias/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Turk
+    given-names: A
+  - family-names: Heneghan
+    given-names: C
+  - family-names: Nunan
+    given-names: D
+  year: 2019
+- type: generic
+  title: Novelty Bias
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/novelty-bias/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Persaud
+    given-names: N
+  - family-names: Heneghan
+    given-names: C
+  year: NA
+- type: generic
+  title: Observer bias
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/observer-bias/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Mahtani
+    given-names: K
+  - family-names: Spencer
+    given-names: EA
+  - family-names: Brassey
+    given-names: J
+  year: 2017
+- type: generic
+  title: One-sided reference bias
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/one-sided-reference-bias/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Spencer
+    given-names: EA
+  - family-names: Brassey
+    given-names: J
+  - family-names: Heneghan
+    given-names: C
+  year: 2017
+- type: generic
+  title: Outcome reporting bias
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/outcome-reporting-bias/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Thomas
+    given-names: ET
+  - family-names: Heneghan
+    given-names: C
+  year: 2017
+- type: generic
+  title: Partial reference bias
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/partial-reference-bias/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Plüddemann
+    given-names: A
+  - family-names: McCall
+    given-names: M
+  year: 2019
+- type: generic
+  title: Perception bias
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/perception-bias/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Spencer
+    given-names: EA
+  - family-names: Brassey
+    given-names: JR
+  year: 2017
+- type: generic
+  title: Performance bias
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/performance-bias/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Banerjee
+    given-names: A
+  - family-names: Pluddemann
+    given-names: A
+  - family-names: O’Sullivan
+    given-names: J
+  - family-names: Nunan
+    given-names: D
+  year: 2019
+- type: generic
+  title: Popularity bias
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/popularity-bias/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Spencer
+    given-names: EA
+  - family-names: Brassey
+    given-names: J
+  - family-names: Heneghan
+    given-names: C
+  year: 2017
+- type: generic
+  title: Positive results bias
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/positive-results-bias/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Plüddemann
+    given-names: A
+  - family-names: Banerjee
+    given-names: A
+  - family-names: O’Sullivan
+    given-names: J
+  year: 2017
+- type: generic
+  title: Prestige Bias
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/prestige-bias/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Wu
+    given-names: AD
+  - family-names: McPherson
+    given-names: K
+  year: 2026
+- type: generic
+  title: Prevalence-incidence (Neyman) bias
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/prevalence-incidence-neyman-bias/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Spencer
+    given-names: EA
+  - family-names: Heneghan
+    given-names: C
+  year: 2017
+- type: generic
+  title: Previous opinion bias
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/previous-opinion-bias/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Heneghan
+    given-names: C
+  - family-names: Spencer
+    given-names: EA
+  year: 2017
+- type: generic
+  title: Publication bias
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/publication-bias/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Devito
+    given-names: N
+  - family-names: Goldacre
+    given-names: B
+  year: 2019
+- type: generic
+  title: Racial Bias
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/racial-bias/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Naicker
+    given-names: R
+  - family-names: Nunan
+    given-names: D
+  year: 2023
+- type: generic
+  title: Recall bias
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/recall-bias/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Spencer
+    given-names: EA
+  - family-names: Brassey
+    given-names: J
+  - family-names: Mahtani
+    given-names: K
+  year: 2017
+- type: generic
+  title: Referral filter bias
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/referral-filter-bias/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Bankhead
+    given-names: C
+  - family-names: Nunan
+    given-names: D
+  - family-names: Aronson
+    given-names: JK
+  year: 2019
+- type: generic
+  title: Regression dilution bias
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/regression-dilution-bias/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Plüddemann
+    given-names: A
+  - family-names: Oke
+    given-names: JL
+  year: 2026
+- type: generic
+  title: Repeated peeks bias
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/repeated-peaks-bias/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Friedemann Smith
+    given-names: C
+  - family-names: McFadden
+    given-names: E
+  - family-names: Bankhead
+    given-names: CR
+  year: 2026
+- type: generic
+  title: Reporting biases
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/reporting-biases/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Richards
+    given-names: GC
+  - family-names: Onakpoya
+    given-names: IJ
+  year: 2019
+- type: generic
+  title: Review biases
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/review-biases/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Plüddemann
+    given-names: A
+  - family-names: Heneghan
+    given-names: C
+  year: 2023
+- type: generic
+  title: Sampling Bias
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/sampling-bias/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Butler
+    given-names: AR
+  - family-names: McPherson
+    given-names: K
+  year: 2026
+- type: generic
+  title: Selection bias
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/selection-bias/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Nunan
+    given-names: D
+  - family-names: Bankhead
+    given-names: C
+  - family-names: Aronson
+    given-names: JK
+  year: 2017
+- type: generic
+  title: Sick Quitter Bias
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/sick-quitter-bias/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Livingstone-Banks
+    given-names: J
+  - family-names: Butler
+    given-names: A
+  year: 2026
+- type: generic
+  title: Spectrum bias
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/spectrum-bias/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Pluddemann
+    given-names: A
+  - family-names: Banerjee
+    given-names: A
+  - family-names: O’Sullivan
+    given-names: J
+  year: 2019
+- type: generic
+  title: Spin Bias
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/spin-bias/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Mahtani
+    given-names: KR
+  - family-names: Chalmers
+    given-names: I
+  - family-names: Nunan
+    given-names: D
+  year: 2019
+- type: generic
+  title: Stage Migration Bias
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/stage-migration-bias/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Oke
+    given-names: JL
+  - family-names: Pluddemann
+    given-names: A
+  year: 2026
+- type: generic
+  title: Starting time bias
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/starting-time-bias/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Heneghan
+    given-names: C
+  year: 2019
+- type: generic
+  title: Sticky diagnosis bias
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/sticky-diagnosis-bias/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Oke
+    given-names: JL
+  - family-names: Plüddemann
+    given-names: A
+  year: 2026
+- type: generic
+  title: Substitution game bias
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/substitution-game-bias/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Heneghan
+    given-names: C
+  - family-names: Spencer
+    given-names: EA
+  year: 2019
+- type: generic
+  title: Unacceptability bias
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/unacceptability-bias/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Heneghan
+    given-names: C
+  - family-names: Spencer
+    given-names: EA
+  year: 2019
+- type: generic
+  title: Unacceptable disease bias
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/unacceptable-disease-bias/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Spencer
+    given-names: EA
+  - family-names: Heneghan
+    given-names: C
+  year: 2017
+- type: generic
+  title: Unmasking (detection signal) bias
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/unmasking-detection-signal-bias/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Spencer
+    given-names: EA
+  - family-names: Aronson
+    given-names: JK
+  - family-names: Heneghan
+    given-names: C
+  year: 2019
+- type: generic
+  title: Verification bias
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/verification-bias/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Pluddemann
+    given-names: A
+  - family-names: McCall
+    given-names: M
+  - family-names: O’Sullivan
+    given-names: J
+  - family-names: Banerjee
+    given-names: A
+  year: 2019
+- type: generic
+  title: Volunteer bias
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/volunteer-bias/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Brassey
+    given-names: J
+  - family-names: Mahtani
+    given-names: KR
+  - family-names: Spencer
+    given-names: EA
+  - family-names: Heneghan
+    given-names: C
+  year: 2017
+- type: generic
+  title: White hat bias
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/white-hat-bias/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Livingstons-Banks
+    given-names: J
+  - family-names: Rickard
+    given-names: L
+  - family-names: Yang
+    given-names: X
+  - family-names: Wu
+    given-names: AD
+  year: 2026
+- type: generic
+  title: Wrong sample size bias
+  collection-title: Catalogue of Bias
+  url: https://catalogofbias.org/biases/wrong-sample-size-bias/
+  authors:
+  - name: Catalogue of Bias Collaboration
+    website: https://catalogofbias.org/
+  - family-names: Spencer
+    given-names: EA
+  - family-names: Brassey
+    given-names: J
+  - family-names: Mahtani
+    given-names: K
+  - family-names: Heneghan
+    given-names: C
+  year: 2017

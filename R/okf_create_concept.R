@@ -3,8 +3,11 @@
 #' 
 #' @param md Path to CoB bias Markdown files.
 #' @param path File path for the created concept Markdown file.
+#' @param write Logical. Should Markdown file be written to file? Default is
+#'   FALSE.
 #' 
-#' @returns File path of the created concept Markdown file.
+#' @returns File path of the created concept Markdown file if `write = TRUE`.
+#'   Otherwise, a character vector of the text for the concept Markdown file.
 #' 
 #' @author Ernest Guevarra
 #' 
@@ -16,7 +19,7 @@
 #' @export
 #' 
 
-okf_create_concept <- function(md, path) {
+okf_create_concept <- function(md, path, write = FALSE) {
   file_path <- file.path(path, basename(md))
 
   bias_text <- readLines(md)
@@ -32,6 +35,7 @@ okf_create_concept <- function(md, path) {
       "tags: [bias, ", 
       sub(pattern = "\\# ", replacement = "", x = bias_text[3]) |>
         sub(pattern = " bias", replacement = "", x = _) |>
+        sub(pattern = " biases", replacement = "", x = _) |>
         tolower(),
       "]"
     ),
@@ -50,7 +54,10 @@ okf_create_concept <- function(md, path) {
     bias_text
   )
 
-  writeLines(text = md_text, con = file_path)
-
-  file_path
+  if (write) {
+    writeLines(text = md_text, con = file_path)
+    file_path
+  } else {
+    md_text
+  }
 }

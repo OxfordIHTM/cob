@@ -2,7 +2,7 @@
 #' Save Catalogue of Bias HTML pages
 #' 
 
-save_cob_html <- function(url, directory, overwrite = FALSE) {
+cob_save_html <- function(url, directory, overwrite = FALSE) {
   bias <- basename(url)
 
   file_name <- file.path(

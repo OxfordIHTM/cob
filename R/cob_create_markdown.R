@@ -15,7 +15,7 @@
 #' @export
 #' 
 
-create_markdown_doc <- function(markdown_text,
+cob_create_markdown <- function(markdown_text,
                                 bias_url,
                                 directory,
                                 overwrite = FALSE) {
