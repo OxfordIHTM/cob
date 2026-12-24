@@ -8,7 +8,7 @@
 [![Project Status: WIP – Initial development is in progress, but there
 has not yet been a stable, usable release suitable for the
 public.](https://www.repostatus.org/badges/latest/wip.svg)](https://www.repostatus.org/#wip)
-[![version](https://img.shields.io/badge/version-v0.0.0.9003-orange)](https://github.com/OxfordIHTM/seypol/releases/tag/v0.0.0.9003)
+[![version](https://img.shields.io/badge/version-v0.1.0-blue)](https://github.com/OxfordIHTM/seypol/releases/tag/v0.1.0)
 [![License for
 code](https://img.shields.io/badge/license_for_code-GPL3.0-blue)](https://opensource.org/licenses/gpl-3.0.html)
 [![License for written
@@ -173,7 +173,7 @@ ollama pull embeddinggemma-2:740m
 ```
 
 The required random access memory (RAM) size for this model is only
-1.3GB so a machine with at least 8GB of RAM will be recommended. This
+1.3GB so a machine with at least 8GB of RAM is recommended. This
 embedding model can be used in a machine without a graphical processing
 unit (GPU).
 
@@ -236,6 +236,20 @@ graph LR
     x2cda8c4445b2e2a5["cob_html_downloads"]:::skipped --> x0b188fcdab66ebc1["cob_markdown_text"]:::skipped
     
   end
+```
+
+To run the workflow, issue the following command in R from within the
+project directory
+
+``` r
+targets::tar_make()
+```
+
+or issue the following command in Terminal from within the project
+directory
+
+``` bash
+Rscript -e  "targets::tar_make()"
 ```
 
 ## Authors
